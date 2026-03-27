@@ -1,0 +1,1 @@
+export default function BookLoad() { return <div className="p-20 text-center"><h1 className="text-4xl text-[#1E3A8A] font-bold">Book Load</h1><p>Under construction according to Phase 1 PRD.</p></div>; }

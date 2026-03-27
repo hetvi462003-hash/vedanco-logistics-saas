@@ -1,0 +1,1 @@
+export default function ChhotaHathi() { return <div className="p-20 text-center"><h1 className="text-4xl text-[#1E3A8A] font-bold">Chhota Hathi Booking</h1><p>Under construction according to Phase 3 PRD.</p></div>; }
